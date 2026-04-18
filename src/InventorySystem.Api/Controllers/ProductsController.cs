@@ -10,7 +10,7 @@ namespace InventorySystem.Api.Controllers;
 [Route("api/[controller]")]
 public class ProductsController : ControllerBase
 {
-    private readonly IProductService _service;
+    private readonly IProductService _service
     private readonly IValidator<ProductCreateDto> _createValidator;
     private readonly IValidator<ProductUpdateDto> _updateValidator;
 
